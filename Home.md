@@ -1,4 +1,4 @@
-# Raspberry Pi 5 Setup Guide for ATRV
+# Raspberry Pi 5 Setup Guide for the ViCoS ATRV
 
 Follow this to reproduce the base setup on the ATRV if the card fails or the system gets bricked in some way. Can be referenced as a general guide for setting up ROS 2 Jazzy on an embedded Pi 5.
 

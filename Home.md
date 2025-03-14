@@ -179,6 +179,7 @@ For smartphone teleop and observability.
 ```bash
 cd ~/colcon_ws/src
 git clone -b ros2 https://github.com/MoffKalast/vizanti.git
+git clone -b jazzy https://github.com/v-kiniv/rws.git
 cd ..
 rosdep install -i --from-path src --rosdistro jazzy -y
 colcon_make
